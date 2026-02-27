@@ -1,0 +1,74 @@
+# Version control
+.git/
+.github/
+
+# Dependencies
+node_modules/
+.venv/
+venv/
+vendor/
+__pycache__/
+*.pyc
+
+# Build artifacts
+dist/
+build/
+out/
+.next/
+.nuxt/
+target/
+
+# Database files
+*.sqlite3
+*.db
+*.sql
+*.dump
+
+# Media and static (generated)
+media/
+uploads/
+staticfiles/
+public/assets/
+
+# Backups
+backups/
+*.backup
+*.bak
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+
+# Logs
+*.log
+logs/
+
+# Testing artifacts
+.coverage
+htmlcov/
+.pytest_cache/
+coverage/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+
+# Large files
+*.pdf
+*.zip
+*.tar.gz
+*.csv
+*.xlsx
+
+# Lock files
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+poetry.lock
+
+# Add project-specific exclusions below
